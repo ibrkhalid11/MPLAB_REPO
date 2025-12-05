@@ -1,0 +1,2 @@
+Keep all documentation here of major projects.
+Include short explanations of what each project is for.
